@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "58714901481",
+    "project_id": "fin-meats",
+    "storage_bucket": "fin-meats.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58714901481:android:781e8f1f10a71240c65978",
+        "android_client_info": {
+          "package_name": "com.example.fin_meats"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD-_190gBMkHN5aTQsbveaWMkgj7CYUyMg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
